@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.interface {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card {
+    background-color: #fff;
+    width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+}
+
+
+.foto-perfil {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #3498db;
+    margin-top: -70px;
+    background-color: white;
+}
+
+
+.nome {
+    margin: 15px 0 10px;
+    font-size: 24px;
+    color: #333;
+}
+
+
+#toggle-btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+#toggle-btn:hover {
+    background-color: #2980b9;
+}
+
+
+.informacoes {
+    margin-top: 20px;
+    display: none;
+}
+
+
+.informacoes h2 {
+    margin: 10px 0;
+    color: #555;
+}
+
+
+               
+
+
+
+
+
+
